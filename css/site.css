@@ -107,7 +107,7 @@ nav.menu{display:flex}
 .float small{font-weight:800;color:var(--muted);font-size:.78rem}
 .fi{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none}
 .fi .ico{width:20px;height:20px}
-.fi.or{background:var(--green)}.fi.nv{background:var(--blue);color:var(--char-dk)}
+.fi.or{background:var(--green)}.fi.nv{background:var(--char);color:#fff}
 .f1{top:9%;left:-3%}.f2{bottom:14%;left:-6%}.f3{top:44%;right:-5%}
 .waves{position:absolute;left:0;right:0;bottom:-1px;height:130px;pointer-events:none}
 .waves svg{position:absolute;inset:0;width:100%;height:100%}
@@ -177,6 +177,8 @@ nav.menu{display:flex}
 .tpanel.on{display:grid}
 .art{background:radial-gradient(circle at 50% 45%,#fff 0%,var(--silver-lt) 70%);border-radius:50% 50% 46% 54% / 55% 45% 55% 45%;aspect-ratio:1;display:grid;place-items:center;border:3px solid var(--silver-lt)}
 .art svg{width:78%}
+.art.photo{overflow:hidden;border-color:#fff;box-shadow:var(--shadow);background:var(--silver-lt)}
+.art.photo img{width:100%;height:100%;object-fit:cover}
 .tpanel .kicker{font-family:"Montserrat",sans-serif;font-style:italic;font-weight:600;color:var(--green);font-size:1.35rem}
 .tpanel h3{font-size:2.2rem}
 .ticks{list-style:none;display:grid;gap:.85rem;margin:1.3rem 0 1.8rem}
@@ -301,7 +303,7 @@ form.done .success{display:block}
 
 /* ---------- CTA band ---------- */
 .cta{background:var(--green);color:#fff;overflow:hidden;padding:5rem 0}
-.cta .rays{--ra:.07;filter:brightness(0) invert(1)}
+.cta .rays{--ra:.03;filter:brightness(0) invert(1)}
 .cta .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
 .insp svg{width:100%;height:auto;border-radius:34px;box-shadow:0 30px 50px -24px rgba(20,22,25,.75)}
 /* gentle motion, requested for this art only */
